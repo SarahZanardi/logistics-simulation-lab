@@ -69,6 +69,10 @@ logistics-simulation-lab/
 
 No cenário base, o fill rate fica perto de 100%. Com **demanda alta** ou **frota reduzida**, o gargalo passa a ser a expedição — o estoque sobra, mas o pedido espera. Com **atraso do fornecedor**, o problema é ruptura: falta produto. Já o **estoque de segurança** elimina a ruptura e, neste modelo, sai mais barato que pagar penalidade — um bom exemplo de decisão guiada por simulação.
 
+## Simulador 3D do armazém
+
+A visualização 3D interativa do armazém — prateleiras, empilhadeiras, docas e os 5 cenários com KPIs — está em [`simulator/index.html`](simulator/index.html). É um arquivo HTML único: baixe e abra no navegador, sem instalar nada. Troque de cenário para ver o estoque, o fill rate e o custo mudarem.
+
 ## Próximos passos
 
 - [ ] Múltiplos produtos/SKUs com curvas ABC
