@@ -35,3 +35,28 @@ def test_no_demand_means_perfect_fill_rate():
     result = run_simulation(Scenario(name="sem demanda", mean_daily_orders=0.01, days=5))
     assert 0.0 <= result.fill_rate <= 1.0
     assert len(result.records) == 5
+
+
+def test_total_cost_is_sum_of_components():
+    result = run_simulation(SCENARIOS["base"])
+    components = (
+        result.transport_cost_brl
+        + result.holding_cost_brl
+        + result.stockout_cost_brl
+    )
+    assert abs(result.total_cost_brl - components) < 1e-9
+    assert result.total_cost_brl > 0
+
+
+def test_safety_stock_protects_service_level():
+    base = run_simulation(SCENARIOS["base"])
+    safety = run_simulation(SCENARIOS["estoque-seguranca"])
+    assert safety.fill_rate >= base.fill_rate
+    assert safety.stockout_days <= base.stockout_days
+
+
+def test_kpis_report_core_metrics():
+    kpis = run_simulation(SCENARIOS["base"]).kpis()
+    for key in ("fill_rate_pct", "dias_com_ruptura", "custo_total_brl"):
+        assert key in kpis
+    assert 0.0 <= kpis["fill_rate_pct"] <= 100.0
