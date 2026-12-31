@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img" aria-label="Fill rate e custo por cenário">
+<rect width="1200" height="470" rx="20" fill="#0B1F3A"/>
+<text x="50" y="62" font-family="Segoe UI,Arial,sans-serif" font-size="30" font-weight="700" fill="#F7F3EA">Fill rate × custo total — 90 dias</text>
+<text x="50" y="94" font-family="Segoe UI,Arial,sans-serif" font-size="18" fill="#9FB3CC">Dados sintéticos · mesma seed · barra = fill rate</text>
+<text x="50" y="164" font-family="Segoe UI,Arial,sans-serif" font-size="21" fill="#F7F3EA">Estoque de segurança</text>
+<rect x="330" y="140" width="560" height="34" rx="8" fill="#ffffff" opacity="0.08"/>
+<rect x="330" y="140" width="560" height="34" rx="8" fill="#2E9E6B"/>
+<text x="912" y="164" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="700" fill="#F7F3EA">100,00%</text>
+<text x="912" y="188" font-family="Segoe UI.Arial.sans-serif" font-size="16" fill="#9FB3CC">R$ 150.022</text>
+<text x="50" y="228" font-family="Segoe UI,Arial,sans-serif" font-size="21" fill="#F7F3EA">Base</text>
+<rect x="330" y="204" width="560" height="34" rx="8" fill="#ffffff" opacity="0.08"/>
+<rect x="330" y="204" width="560" height="34" rx="8" fill="#C9A227"/>
+<text x="912" y="228" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="700" fill="#F7F3EA">99,97%</text>
+<text x="912" y="252" font-family="Segoe UI.Arial.sans-serif" font-size="16" fill="#9FB3CC">R$ 156.127</text>
+<text x="50" y="292" font-family="Segoe UI,Arial,sans-serif" font-size="21" fill="#F7F3EA">Demanda +40%</text>
+<rect x="330" y="268" width="560" height="34" rx="8" fill="#ffffff" opacity="0.08"/>
+<rect x="330" y="268" width="545" height="34" rx="8" fill="#E0A526"/>
+<text x="912" y="292" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="700" fill="#F7F3EA">97,33%</text>
+<text x="912" y="316" font-family="Segoe UI.Arial.sans-serif" font-size="16" fill="#9FB3CC">R$ 403.470</text>
+<text x="50" y="356" font-family="Segoe UI,Arial,sans-serif" font-size="21" fill="#F7F3EA">Atraso do fornecedor</text>
+<rect x="330" y="332" width="560" height="34" rx="8" fill="#ffffff" opacity="0.08"/>
+<rect x="330" y="332" width="514" height="34" rx="8" fill="#D95D5D"/>
+<text x="912" y="356" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="700" fill="#F7F3EA">91,87%</text>
+<text x="912" y="380" font-family="Segoe UI.Arial.sans-serif" font-size="16" fill="#9FB3CC">R$ 489.890</text>
+<text x="50" y="420" font-family="Segoe UI,Arial,sans-serif" font-size="21" fill="#F7F3EA">Frota −35%</text>
+<rect x="330" y="396" width="560" height="34" rx="8" fill="#ffffff" opacity="0.08"/>
+<rect x="330" y="396" width="512" height="34" rx="8" fill="#D95D5D"/>
+<text x="912" y="420" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="700" fill="#F7F3EA">91,49%</text>
+<text x="912" y="444" font-family="Segoe UI.Arial.sans-serif" font-size="16" fill="#9FB3CC">R$ 411.996</text>
+</svg>
